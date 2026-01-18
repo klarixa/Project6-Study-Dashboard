@@ -1,0 +1,12 @@
+node_modules
+.svelte-kit
+build
+.env
+.env.*
+!.env.example
+.vercel
+.output
+*.log
+*_log.txt
+*_output.txt
+errors.txt
